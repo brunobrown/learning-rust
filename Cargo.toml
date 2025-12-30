@@ -1,0 +1,18 @@
+[package]
+name = "learning-rust"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[[bin]]
+name = "aula01"
+path = "src/aula_01/main.rs"
+
+[[bin]]
+name = "aula02"
+path = "src/aula_02/main.rs"
+
+[[bin]]
+name = "aula03"
+path = "src/aula_03/main.rs"
